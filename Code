@@ -70,7 +70,7 @@ void draw() {
   }
   drawAdvice();
   fill(255, 220, 100);
-  text(message, 30, 530);
+  text(message, 30, 540);
   fill(200);
   text("UP/DOWN: choose    LEFT/RIGHT: change value    R: reset", 30, 560);
 }
